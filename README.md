@@ -14,7 +14,7 @@ docker run -d -p 8081:80 --name web1 web1_httpd
 
 cp web1_httpd_nama web2_httpd_nama
 
-cs web2_httpd_nama
+cd web2_httpd_nama
 
 cd folder githubmu
 
